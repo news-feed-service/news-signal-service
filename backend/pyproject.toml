@@ -20,7 +20,7 @@ dependencies = [
   "email-validator==2.1.1",
 
   # DB (MySQL 기준)
-  "sqlalchemy==2.0.29",
+  "sqlalchemy==2.0.45",
   "pymysql==1.1.0",
 
   # Utils
